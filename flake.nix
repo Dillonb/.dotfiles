@@ -2,7 +2,7 @@
   description = "Dillon's NixOS configuration";
 
   inputs = {
-    nixos-stable.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixos-stable.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixos-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     sops-nix = {
