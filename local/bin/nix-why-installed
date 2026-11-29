@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+set -o pipefail
+
+if [ -z "$1" ]; then
+    echo "Usage: $0 <store path | file in the store>"
+    exit 1
+fi
+
+path=$(readlink -f "$1")
+case "$path" in
+    /nix/store/*) ;;
+    *)
+        echo "$1 is not in the nix store"
+        exit 1
+        ;;
+esac
+# Strip to the top-level store path (/nix/store/<hash>-<name>)
+path=$(echo "$path" | cut -d/ -f1-4)
+
+roots=$(nix-store --query --roots "$path" 2> >(grep -v '^removing stale link' >&2)) || exit 1
+
+if [ -z "$roots" ]; then
+    echo "$path has no GC roots (it will be removed by the next garbage collection)"
+    exit 0
+fi
+
+# Processes show up as many /proc/<pid>/... roots; summarize them on one line
+pids=$(echo "$roots" | sed -n 's|^/proc/\([0-9]*\)/.*|\1|p' | sort -un)
+roots=$(echo "$roots" | grep -v '^/proc/')
+
+echo "$roots" | grep -v '^$' | while IFS= read -r line; do
+    root=${line% -> *}
+    target=${line##* -> }
+    echo "$root"
+    if [ "$target" != "$path" ] && [ -e "$target" ]; then
+        nix --extra-experimental-features nix-command why-depends "$target" "$path" 2>/dev/null | sed 's/^/    /'
+    fi
+done
+
+if [ -n "$pids" ]; then
+    # shellcheck disable=SC2086
+    names=$(ps -o comm= -p "$(echo $pids | tr ' ' ',')" 2>/dev/null | sed 's/^\.//; s/-wrap.*//' | sort -u | paste -sd, - | sed 's/,/, /g')
+    echo "In use by $(echo "$pids" | wc -l) running process(es): $names"
+fi
