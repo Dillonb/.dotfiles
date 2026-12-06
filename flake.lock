@@ -69,6 +69,26 @@
         "type": "github"
       }
     },
+    "clice": {
+      "inputs": {
+        "nixpkgs": [
+          "nixos-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796505283,
+        "narHash": "sha256-s8C4JMNKvkGpYTF7pFOGTIKLNJA0Sbzzs2kolRYBOPg=",
+        "owner": "Dillonb",
+        "repo": "clice-flake",
+        "rev": "91b8f322d0ec27b2ff03baa8fad444ed90e31e05",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Dillonb",
+        "repo": "clice-flake",
+        "type": "github"
+      }
+    },
     "copyparty": {
       "inputs": {
         "flake-utils": "flake-utils",
@@ -615,6 +635,7 @@
       "inputs": {
         "bc250-nixos": "bc250-nixos",
         "ble-scale": "ble-scale",
+        "clice": "clice",
         "copyparty": "copyparty",
         "darwin": "darwin",
         "detectcharset": "detectcharset",

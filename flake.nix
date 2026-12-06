@@ -81,6 +81,10 @@
       url = "github:numtide/llm-agents.nix";
       inputs.nixpkgs.follows = "nixos-unstable";
     };
+    clice = {
+      url = "github:Dillonb/clice-flake";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
   };
 
   outputs =

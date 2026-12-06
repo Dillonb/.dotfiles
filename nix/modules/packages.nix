@@ -27,6 +27,8 @@ let
   pwndbg = inputs.pwndbg.packages."${pkgs.stdenv.hostPlatform.system}".default;
   pwndbg-lldb = inputs.pwndbg.packages."${pkgs.stdenv.hostPlatform.system}".pwndbg-lldb;
 
+  clice = inputs.clice.packages."${pkgs.stdenv.hostPlatform.system}".clice;
+
   obsidian-headless =
     inputs.self.packages."${pkgs.stdenv.hostPlatform.system}".obsidian-headless or skip;
 
@@ -115,7 +117,7 @@ let
         # x64 only stuff
         (x64 big protonmail-desktop)
         (x64 big google-chrome)
-        (x64 unstable.discord)
+        (x64 stable.discord)
         (x64 big jellyfin-desktop)
         # (x64 big slack)
         # (x64 big renderdoc)
@@ -211,6 +213,7 @@ let
       delta
       (big slop.copilot-cli)
       (big slop.pi)
+      (big clice)
 
       # Notes
       obsidian-headless
