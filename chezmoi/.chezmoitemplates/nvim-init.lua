@@ -273,7 +273,6 @@ require("lazy").setup({
         'lua_ls',
         -- 'clangd',
         'clice',
-        'rust_analyzer',
         'tinymist',
         'bashls',
         'omnisharp',
