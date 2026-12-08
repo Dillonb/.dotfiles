@@ -650,6 +650,7 @@
         "nixos-wsl": "nixos-wsl",
         "plasma-manager": "plasma-manager",
         "pwndbg": "pwndbg",
+        "sable": "sable",
         "slop": "slop",
         "sops-nix": "sops-nix",
         "ts3status": "ts3status"
@@ -674,6 +675,26 @@
         "owner": "oxalica",
         "repo": "rust-overlay",
         "type": "github"
+      }
+    },
+    "sable": {
+      "inputs": {
+        "nixpkgs": [
+          "nixos-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796691632,
+        "narHash": "sha256-1l3LfzJZQBCrjerfJfNd8uPyQQ0JGQQ+8+xDyZDXuGg=",
+        "ref": "refs/heads/main",
+        "rev": "be93339a5d88f126806b4bbcec5395527462c3fd",
+        "revCount": 9307,
+        "type": "git",
+        "url": "https://git.sable.moe/SableClient/sable-next"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://git.sable.moe/SableClient/sable-next"
       }
     },
     "slop": {

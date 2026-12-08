@@ -85,6 +85,10 @@
       url = "github:Dillonb/clice-flake";
       inputs.nixpkgs.follows = "nixos-unstable";
     };
+    "sable" = {
+      url = "git+https://git.sable.moe/SableClient/sable-next";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
   };
 
   outputs =

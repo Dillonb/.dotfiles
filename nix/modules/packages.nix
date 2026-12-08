@@ -27,6 +27,8 @@ let
   pwndbg = inputs.pwndbg.packages."${pkgs.stdenv.hostPlatform.system}".default;
   pwndbg-lldb = inputs.pwndbg.packages."${pkgs.stdenv.hostPlatform.system}".pwndbg-lldb;
 
+  sable-desktop = inputs.sable.packages."${pkgs.stdenv.hostPlatform.system}".sable-desktop;
+
   clice = inputs.clice.packages."${pkgs.stdenv.hostPlatform.system}".clice;
 
   obsidian-headless =
@@ -67,6 +69,7 @@ let
         (big signal-desktop)
         # hexchat
         (big element-desktop)
+        (big sable-desktop)
 
         # Dev
         docker-compose
