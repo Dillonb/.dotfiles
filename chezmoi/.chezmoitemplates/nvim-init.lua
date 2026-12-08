@@ -707,10 +707,11 @@ require("lazy").setup({
     "https://github.com/github/copilot.vim.git",
     init = function()
       vim.g.copilot_enabled = true
+      vim.g.copilot_no_tab_map = true
     end,
     event = { "BufReadPre", "BufNewFile" },
     keys = {
-      { '<Tab>',      '<Plug>(copilot-accept-line)', mode = "i" },
+      { '<Tab>',      'copilot#AcceptLine("\\t")', mode = "i", expr = true, replace_keycodes = false },
       { '<leader>ct', Copilot_toggle,                mode = "n" },
     }
   },
