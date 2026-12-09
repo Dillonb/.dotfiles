@@ -120,7 +120,7 @@ let
         # x64 only stuff
         (x64 big protonmail-desktop)
         (x64 big google-chrome)
-        (x64 stable.discord)
+        (x64 discord)
         (x64 big jellyfin-desktop)
         # (x64 big slack)
         # (x64 big renderdoc)
