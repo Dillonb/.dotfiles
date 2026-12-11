@@ -68,7 +68,7 @@ let
         # (big unstable.vesktop)
         (big signal-desktop)
         # hexchat
-        (big element-desktop)
+        # (big element-desktop)
         (big sable-desktop)
 
         # Dev
