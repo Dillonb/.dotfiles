@@ -125,7 +125,7 @@ let
         # (x64 big slack)
         # (x64 big renderdoc)
         (x64 big spotify)
-        (x64 big teamspeak6-client)
+        (x64 big stable.teamspeak6-client)
         # (x64 big gaming lutris)
         (x64 big gaming faugus-launcher)
 
