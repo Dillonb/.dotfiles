@@ -684,17 +684,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797050059,
-        "narHash": "sha256-DlVXlzac58l8kvbQpItkvKyACF/cGs1IEqs7koQai9w=",
-        "ref": "refs/heads/main",
-        "rev": "ae4487b9340ebd73feb0623ab6504c46521aec0b",
-        "revCount": 9331,
-        "type": "git",
-        "url": "https://git.sable.moe/SableClient/sable-next"
+        "lastModified": 1797338107,
+        "narHash": "sha256-yWkI7k9vKQZ7Mpr1lJ9XBEnutw4ffMu0Y8n/RW37Vcs=",
+        "owner": "SableClient",
+        "repo": "sable-next",
+        "rev": "3396587f888cc7e24538555a9a285a306d6d3611",
+        "type": "github"
       },
       "original": {
-        "type": "git",
-        "url": "https://git.sable.moe/SableClient/sable-next"
+        "owner": "SableClient",
+        "repo": "sable-next",
+        "type": "github"
       }
     },
     "slop": {

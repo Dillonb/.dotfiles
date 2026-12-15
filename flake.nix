@@ -86,7 +86,7 @@
       inputs.nixpkgs.follows = "nixos-unstable";
     };
     "sable" = {
-      url = "git+https://git.sable.moe/SableClient/sable-next";
+      url = "github:SableClient/sable-next";
       inputs.nixpkgs.follows = "nixos-unstable";
     };
   };
