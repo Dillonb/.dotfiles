@@ -87,7 +87,6 @@
     };
     "sable" = {
       url = "github:SableClient/sable-next/4590d489ce4588ba1b6162be3981e2e11c5ce292";
-      inputs.nixpkgs.follows = "nixos-unstable";
     };
   };
 
