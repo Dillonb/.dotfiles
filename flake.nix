@@ -450,7 +450,6 @@
         in
         {
           sops-yaml = pkgs.callPackage ./nix/secrets/sops-yaml.nix { };
-          obsidian-headless = pkgs.callPackage ./nix/packages/obsidian-headless/package.nix { };
         }
       );
 

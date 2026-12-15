@@ -31,9 +31,6 @@ let
 
   clice = inputs.clice.packages."${pkgs.stdenv.hostPlatform.system}".clice;
 
-  obsidian-headless =
-    inputs.self.packages."${pkgs.stdenv.hostPlatform.system}".obsidian-headless or skip;
-
   slop = inputs.slop.packages."${pkgs.stdenv.hostPlatform.system}";
 
   linuxWorkstationPackages = (
