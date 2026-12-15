@@ -684,16 +684,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797338107,
-        "narHash": "sha256-yWkI7k9vKQZ7Mpr1lJ9XBEnutw4ffMu0Y8n/RW37Vcs=",
+        "lastModified": 1797289461,
+        "narHash": "sha256-RyngPOymvYhP1FH41WOAblUaX5gBnbxNV2Dr+8HPVoU=",
         "owner": "SableClient",
         "repo": "sable-next",
-        "rev": "3396587f888cc7e24538555a9a285a306d6d3611",
+        "rev": "4590d489ce4588ba1b6162be3981e2e11c5ce292",
         "type": "github"
       },
       "original": {
         "owner": "SableClient",
         "repo": "sable-next",
+        "rev": "4590d489ce4588ba1b6162be3981e2e11c5ce292",
         "type": "github"
       }
     },
