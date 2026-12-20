@@ -71,21 +71,19 @@
     },
     "clice": {
       "inputs": {
-        "nixpkgs": [
-          "nixos-unstable"
-        ]
+        "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796505283,
-        "narHash": "sha256-s8C4JMNKvkGpYTF7pFOGTIKLNJA0Sbzzs2kolRYBOPg=",
-        "owner": "Dillonb",
-        "repo": "clice-flake",
-        "rev": "91b8f322d0ec27b2ff03baa8fad444ed90e31e05",
+        "lastModified": 1797751811,
+        "narHash": "sha256-0fI9WGbOOqkVM00pOu6ncD1XExgHXcQOkifgYbdyRIM=",
+        "owner": "clice-io",
+        "repo": "nix",
+        "rev": "18ca895894e5a1fdc0338bc46e021571f610f5f4",
         "type": "github"
       },
       "original": {
-        "owner": "Dillonb",
-        "repo": "clice-flake",
+        "owner": "clice-io",
+        "repo": "nix",
         "type": "github"
       }
     },
@@ -478,7 +476,7 @@
     "nixos-wsl": {
       "inputs": {
         "flake-compat": "flake-compat_2",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs_2"
       },
       "locked": {
         "lastModified": 1797096694,
@@ -497,6 +495,22 @@
     },
     "nixpkgs": {
       "locked": {
+        "lastModified": 1790117938,
+        "narHash": "sha256-KgxFEzwzcmyNe4mqlYtsZjzy40mLcNVKtaeoCf5tCGg=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "bd495b825e5c4365131f9b744cce923d42c06158",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-26.05-darwin",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
         "lastModified": 1794042290,
         "narHash": "sha256-ziZn2PvCJE5JEEpqTdxXwJpPB+L3YqoCpTAMCzyaP3U=",
         "owner": "NixOS",
@@ -511,7 +525,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_2": {
+    "nixpkgs_3": {
       "locked": {
         "lastModified": 1794537146,
         "narHash": "sha256-bTKSclXJAmo9qdxPedTBHUGr8awPr4BrbOoOutJsYIc=",
@@ -692,7 +706,7 @@
     },
     "sable": {
       "inputs": {
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": "nixpkgs_3"
       },
       "locked": {
         "lastModified": 1797289461,

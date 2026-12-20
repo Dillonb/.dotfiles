@@ -82,8 +82,7 @@
       inputs.nixpkgs.follows = "nixos-unstable";
     };
     clice = {
-      url = "github:Dillonb/clice-flake";
-      inputs.nixpkgs.follows = "nixos-unstable";
+      url = "github:clice-io/nix";
     };
     "sable" = {
       url = "github:SableClient/sable-next/4590d489ce4588ba1b6162be3981e2e11c5ce292";
