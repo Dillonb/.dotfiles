@@ -1,4 +1,4 @@
-{ pkgs, ... }: {
+{ lib, pkgs, ... }: {
   boot.loader = {
     grub.enable = false;
     generic-extlinux-compatible.enable = true;
@@ -21,6 +21,9 @@
         enable = true;
         uboot.enable = true;
       };
+      configtxt.deviceTreeOverlays.pi4 = lib.mkForce [
+        { vc4-fkms-v3d.cma-size = 256 * 1024 * 1024; }
+      ];
     };
     deviceTree = {
       enable = true;
