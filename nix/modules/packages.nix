@@ -251,7 +251,6 @@ let
       chezmoi
       (big unstable.yt-dlp)
       (big mediainfo)
-      television
       nvd
       fend
       zoxide
@@ -265,7 +264,6 @@ let
       # Nix utils
       (big nixfmt)
       unstable.attic-client
-      (big nix-search-tv)
       (big nixd) # nix language server
       nix-tree
       (big statix)
