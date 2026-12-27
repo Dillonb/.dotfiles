@@ -159,6 +159,7 @@ let
       (big valgrind)
       (big gdb)
       (big bubblewrap)
+      (big nuget)
 
       # System status
       iotop
@@ -207,7 +208,6 @@ let
       # (big bear)
       (big bash-language-server)
       lazygit
-      (big nuget)
       (big powershell)
       (big nodejs)
       delta
