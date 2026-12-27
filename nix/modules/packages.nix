@@ -90,7 +90,7 @@ let
         (big pwntools)
 
         # Notes
-        obsidian
+        (big obsidian)
 
         # Misc/Media
         (big gimp)
