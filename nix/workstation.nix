@@ -50,7 +50,7 @@
     firefox.enable = true;
 
     # GUI for configuring logitech unifying receivers
-    solaar.enable = true;
+    # solaar.enable = true;
 
     _1password.enable = true;
     _1password-gui = {
